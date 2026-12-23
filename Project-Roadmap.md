@@ -1,15 +1,87 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>🗺️ Project Roadmap</span></h1><h2><span>🚀 Vision</span></h2><p><span>The goal of </span><strong><span>PORTFOLIO-RAVI</span></strong><span> is to build a professional digital presence that continuously evolves with my development journey, technical skills, and projects.</span></p><p><span>This roadmap outlines completed work, ongoing improvements, and future development goals.</span></p><div><hr></div><h2><span>✅ Completed</span></h2><ul><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>Initial portfolio development.</span></p></div></li><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>GitHub repository setup.</span></p></div></li><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>Portfolio deployment on Vercel.</span></p></div></li><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>Project showcase section.</span></p></div></li><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>Technical skills presentation.</span></p></div></li><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>Certifications and achievements section.</span></p></div></li><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>GitHub Wiki documentation setup.</span></p></div></li><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>Basic repository security configuration.</span></p></div></li></ul><h2><span>🔄 In Progress</span></h2><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Continuous UI/UX improvements.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Portfolio content refinement.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Dependency and security maintenance.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Documentation improvements.</span></p></div></li></ul><h2><span>🎯 Planned Features</span></h2><h3><span>Design &amp; Experience</span></h3><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve responsive layouts.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Enhance animations and transitions.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve accessibility.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Refine visual consistency.</span></p></div></li></ul><h3><span>Development</span></h3><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Optimize application performance.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve code organization.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Review dependencies regularly.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve maintainability.</span></p></div></li></ul><h3><span>Content &amp; Showcase</span></h3><ul><li><span><input type="checkbox" disabled=""></span><div><p><span>Add new development projects.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Update certifications and achievements.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Showcase new technical skills.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Keep professional information updated.</span></p></div></li></ul><div><hr></div><h2><span>📊 Project Status</span></h2>
-Area | Status
--- | --
-Initial Development | Completed
-Deployment | Completed
-Documentation | In Progress
-UI/UX Improvements | Planned
-Performance Optimization | Planned
-Future Enhancements | Ongoing
+# 🗺️ Project Roadmap
 
-<h2><span>🔮 Long-Term Goals</span></h2><ul><li><p><span>Maintain a modern and professional portfolio.</span></p></li><li><p><span>Showcase practical software and AI/ML projects.</span></p></li><li><p><span>Improve performance and accessibility.</span></p></li><li><p><span>Build a stronger developer presence.</span></p></li><li><p><span>Continuously learn and experiment with new technologies.</span></p></li></ul><h2><span>🤝 Feedback &amp; Suggestions</span></h2><p><span>Ideas and constructive feedback are welcome.</span></p><p><span>You can connect with me through:</span></p><ul><li><p><strong><span>GitHub:</span></strong><span> </span><a href="https://github.com/RAVIxTREME"><span>https://github.com/RAVIxTREME</span></a></p></li><li><p><strong><span>LinkedIn:</span></strong><span> </span><a href="https://www.linkedin.com/in/ravi-bhosale-a6291a393/"><span>https://www.linkedin.com/in/ravi-bhosale-a6291a393/</span></a></p></li><li><p><strong><span>Portfolio:</span></strong><span> </span><a href="https://ravi-portfolio-two-sigma.vercel.app/"><span>https://ravi-portfolio-two-sigma.vercel.app/</span></a></p></li></ul><div><hr></div><p><strong><span>Maintained by Ravi Bhosale | RAVIxTREME</span></strong></p><p><em><span>Think. Design. Build. Ship.</span></em></p><p><span>© 2026 Ravi Bhosale. All Rights Reserved.</span></p><!--EndFragment-->
-</body>
-</html>
+## 🚀 Vision
+
+The goal of **PORTFOLIO-RAVI** is to build a professional digital presence that evolves with my development journey, technical skills, and projects.
+
+This roadmap outlines completed work, ongoing improvements, and future development goals.
+
+---
+
+## ✅ Completed
+
+- [x] Initial portfolio development
+- [x] GitHub repository setup
+- [x] Portfolio deployment on Vercel
+- [x] Project showcase section
+- [x] Technical skills presentation
+- [x] Certifications and achievements section
+- [x] GitHub Wiki documentation setup
+- [x] Basic repository security configuration
+
+## 🔄 In Progress
+
+- [ ] Continuous UI/UX improvements
+- [ ] Portfolio content refinement
+- [ ] Dependency and security maintenance
+- [ ] Documentation improvements
+
+## 🎯 Planned Features
+
+### Design & Experience
+
+- [ ] Improve responsive layouts
+- [ ] Enhance animations and transitions
+- [ ] Improve accessibility
+- [ ] Refine visual consistency
+
+### Development
+
+- [ ] Optimize application performance
+- [ ] Improve code organization
+- [ ] Review dependencies regularly
+- [ ] Improve maintainability
+
+### Content & Showcase
+
+- [ ] Add new development projects
+- [ ] Update certifications and achievements
+- [ ] Showcase new technical skills
+- [ ] Keep professional information up to date
+
+---
+
+## 📊 Project Status
+
+| Area | Status |
+|---|---|
+| Initial Development | ✅ Completed |
+| Deployment | ✅ Completed |
+| Documentation | 🔄 In Progress |
+| UI/UX Improvements | 📋 Planned |
+| Performance Optimization | 📋 Planned |
+| Future Enhancements | ♾️ Ongoing |
+
+## 🔮 Long-Term Goals
+
+- Maintain a modern and professional portfolio.
+- Showcase practical software and AI/ML projects.
+- Improve performance and accessibility.
+- Build a stronger developer presence.
+- Keep learning and experimenting with new technologies.
+
+## 🤝 Feedback & Suggestions
+
+Ideas and constructive feedback are welcome. You can connect with me through:
+
+- **GitHub:** [github.com/RAVIxTREME](https://github.com/RAVIxTREME)
+- **LinkedIn:** [linkedin.com/in/ravi-bhosale-a6291a393](https://www.linkedin.com/in/ravi-bhosale-a6291a393/)
+- **Portfolio:** [porfoliorx.vercel.app](https://porfoliorx.vercel.app)
+
+---
+
+**Maintained by Ravi Bhosale | RAVIxTREME**
+
+*Think. Design. Build. Ship.*
+
+© 2026 Ravi Bhosale. All Rights Reserved.
