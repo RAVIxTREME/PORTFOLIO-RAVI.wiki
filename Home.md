@@ -1,12 +1,93 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>🚀 RAVIxTREME | Portfolio Documentation</span></h1><p><br><br></p><h3><span>Think. Design. Build. Ship.</span></h3><p><span>A personal developer portfolio showcasing my work, technical skills, projects, certifications, and continuous learning journey.</span></p><div><hr></div><h2><span>🌐 Explore</span></h2>
-Resource | Link
--- | --
-🌍 Live Portfolio | Visit Website
-💻 GitHub Repository | View Source Code
-👨‍💻 GitHub Profile | RAVIxTREME
+# 🚀 RAVIxTREME | Portfolio Documentation
 
-<div><hr></div><h2><span>📌 About the Project</span></h2><p><strong><span>PORTFOLIO-RAVI</span></strong><span> is my personal developer portfolio, built to showcase my technical journey, projects, skills, certifications, and achievements.</span></p><p><span>It brings together my work and interests in:</span></p><ul><li><p><span>Python Development</span></p></li><li><p><span>Web Development</span></p></li><li><p><span>Artificial Intelligence</span></p></li><li><p><span>Machine Learning</span></p></li></ul><blockquote><p><span>Learning continuously. Building consistently. Improving every day.</span></p></blockquote><h2><span>✨ Key Features</span></h2><ul><li><p><span>🎨 Modern portfolio interface</span></p></li><li><p><span>📱 Responsive design</span></p></li><li><p><span>💼 Project showcase</span></p></li><li><p><span>🧠 Technical skills section</span></p></li><li><p><span>🏆 Certifications and achievements</span></p></li><li><p><span>👨‍💻 Developer introduction</span></p></li><li><p><span>🚀 Continuous improvements</span></p></li></ul><h2><span>🛠️ Technology Stack</span></h2><p><br><br><br><br><br></p><h2><span>📚 Documentation</span></h2><ul><li><p><a href="About-This-Project"><span>About This Project</span></a></p></li><li><p><a href="Tech-Stack"><span>Technology Stack</span></a></p></li><li><p><a href="Setup-Guide"><span>Setup Guide</span></a></p></li><li><p><a href="Project-Roadmap"><span>Project Roadmap</span></a></p></li></ul><h2><span>🗺️ Development Roadmap</span></h2><ul><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>Build and deploy the portfolio.</span></p></div></li><li><span><input type="checkbox" disabled="" checked=""></span><div><p><span>Establish the GitHub repository.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Improve UI/UX.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Optimize performance and accessibility.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Add new projects and achievements.</span></p></div></li><li><span><input type="checkbox" disabled=""></span><div><p><span>Maintain dependencies and security.</span></p></div></li></ul><h2><span>🔐 Security &amp; Licensing</span></h2><p><span>This is a personal portfolio project. All rights are reserved by the repository owner.</span></p><p><span>Please obtain written permission before copying, modifying, redistributing, or reusing the source code.</span></p><p><span>For security concerns or permission requests:</span></p><p><span>📧 </span><a href="mailto:ravixtreme.dev@proton.me"><span>ravixtreme.dev@proton.me</span></a></p><h2><span>👨‍💻 About the Developer</span></h2><p><strong><span>Ravi Bhosale | RAVIxTREME</span></strong></p><p><span>Aspiring AI Engineer | Python Developer | Web Development Enthusiast</span></p><p><span>Currently exploring Python, Artificial Intelligence &amp; Machine Learning, React, Django, and MySQL.</span></p><ul><li><p><a href="https://github.com/RAVIxTREME"><span>GitHub</span></a></p></li><li><p><a href="https://www.linkedin.com/in/ravi-bhosale-a6291a393/"><span>LinkedIn</span></a></p></li></ul><div><hr></div><p><em><span>Built with curiosity. Improved with consistency.</span></em></p><p><strong><span>© 2026 Ravi Bhosale | RAVIxTREME</span></strong></p><!--EndFragment-->
-</body>
-</html>
+### Think. Design. Build. Ship.
+
+A personal developer portfolio showcasing my work, technical skills, projects, certifications, and continuous learning journey.
+
+---
+
+## 🌐 Explore
+
+| Resource | Link |
+|---|---|
+| 🌍 Live Portfolio | [Visit Website](https://(https://porfoliorx.vercel.app/) |
+| 💻 GitHub Repository | [View Source Code](https://github.com/RAVIxTREME/PORTFOLIO-RAVI) |
+| 👨‍💻 GitHub Profile | [RAVIxTREME](https://github.com/RAVIxTREME) |
+
+---
+
+## 📌 About the Project
+
+**PORTFOLIO-RAVI** is my personal developer portfolio, built to showcase my technical journey, projects, skills, certifications, and achievements.
+
+It brings together my work and interests in:
+
+- Python Development
+- Web Development
+- Artificial Intelligence
+- Machine Learning
+
+> Learning continuously. Building consistently. Improving every day.
+
+## ✨ Key Features
+
+- 🎨 Modern portfolio interface
+- 📱 Responsive design
+- 💼 Project showcase
+- 🧠 Technical skills section
+- 🏆 Certifications and achievements
+- 👨‍💻 Developer introduction
+- 🚀 Continuous improvements
+
+## 🛠️ Technology Stack
+
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Frontend:** React *(in progress)*
+- **Backend:** Django *(in progress)*
+- **Database:** MySQL *(in progress)*
+- **Domains of interest:** Artificial Intelligence, Machine Learning
+
+> Add or remove items here to match what the site actually uses.
+
+## 📚 Documentation
+
+- [About This Project](About-This-Project)
+- [Technology Stack](Tech-Stack)
+- [Setup Guide](Setup-Guide)
+- [Project Roadmap](Project-Roadmap)
+
+## 🗺️ Development Roadmap
+
+- [x] Build and deploy the portfolio
+- [x] Establish the GitHub repository
+- [ ] Improve UI/UX
+- [ ] Optimize performance and accessibility
+- [ ] Add new projects and achievements
+- [ ] Maintain dependencies and security
+
+## 🔐 Security & Licensing
+
+This is a personal portfolio project. All rights are reserved by the repository owner.
+
+Please obtain written permission before copying, modifying, redistributing, or reusing the source code.
+
+For security concerns or permission requests:
+
+📧 [ravixtreme.dev@proton.me](mailto:ravixtreme.dev@proton.me)
+
+## 👨‍💻 About the Developer
+
+**Ravi Bhosale | RAVIxTREME**
+
+Aspiring AI Engineer | Python Developer | Web Development Enthusiast
+
+Currently exploring Python, Artificial Intelligence & Machine Learning, React, Django, and MySQL.
+
+- [GitHub](https://github.com/RAVIxTREME)
+- [LinkedIn](https://www.linkedin.com/in/ravi-bhosale-a6291a393/)
+
+---
+
+*Built with curiosity. Improved with consistency.*
+
+**© 2026 Ravi Bhosale | RAVIxTREME**
