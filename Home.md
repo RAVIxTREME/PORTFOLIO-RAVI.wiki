@@ -10,7 +10,7 @@ A personal developer portfolio showcasing my work, technical skills, projects, c
 
 | Resource | Link |
 |---|---|
-| 🌍 Live Portfolio | [Visit Website] (https://(https://porfoliorx.vercel.app/) |
+| 🌍 Live Portfolio | [Visit Website] (https://porfoliorx.vercel.app/) |
 | 💻 GitHub Repository | [View Source Code](https://github.com/RAVIxTREME/PORTFOLIO-RAVI) |
 | 👨‍💻 GitHub Profile | [RAVIxTREME](https://github.com/RAVIxTREME) |
 
